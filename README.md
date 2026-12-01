@@ -11,8 +11,8 @@ HIERBALITE es una aplicación web progresiva (PWA) de hierbas naturales, tés e 
 - **Notificaciones:** avisos dentro de la aplicación y marcado de leídos.
 - **Panel administrativo:** gestión de usuarios, productos, categorías, solicitudes, galería y auditoría según el rol.
 - **Funcionamiento offline:** copias reales en IndexedDB y cola de operaciones pendientes.
-- **Sincronización idempotente:** reenvío seguro de operaciones sin duplicar registros.
+- **Sincronización sin duplicados:** reenvío seguro de operaciones aunque se reintenten.
 - **API y base de datos:** API en PHP/PDO con MySQL como fuente de verdad.
-- **Diseño responsive:** interfaz adaptable a móvil, tableta y escritorio.
+- **Diseño adaptable:** interfaz para móvil, tableta y escritorio.
 - **Seguridad:** sesión con cookie HttpOnly, CSRF, validación en servidor y contraseñas con hash.
 - **Elementos del dispositivo:** vibración, geolocalización, orientación, batería, cámara y estado de red con degradación clara.
