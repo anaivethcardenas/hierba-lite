@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="titulo2 desc2">
+  <title id="titulo2">Hierbas naturales seleccionadas</title>
+  <desc id="desc2">Ilustración de frascos de vidrio con lavanda, manzanilla y romero sobre una mesa clara.</desc>
+  <defs>
+    <linearGradient id="fondo2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#faf6ea"/>
+      <stop offset=".5" stop-color="#f0eddc"/>
+      <stop offset="1" stop-color="#d9e3c9"/>
+    </linearGradient>
+    <linearGradient id="vidrio2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".76"/>
+      <stop offset=".45" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".68"/>
+    </linearGradient>
+    <linearGradient id="cork2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d8b184"/>
+      <stop offset="1" stop-color="#b58455"/>
+    </linearGradient>
+    <radialGradient id="luz2" cx=".5" cy=".35" r=".7">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#fondo2)"/>
+  <ellipse cx="600" cy="390" rx="520" ry="390" fill="url(#luz2)"/>
+  <circle cx="1040" cy="140" r="210" fill="#ffffff" opacity=".36"/>
+  <circle cx="120" cy="760" r="260" fill="#b9cda4" opacity=".3"/>
+
+  <g opacity=".55" fill="#8fa87a">
+    <path d="M95 250c40-52 88-58 122-32-34 43-82 58-122 32Z"/>
+    <path d="M1010 300c46-44 93-40 122-8-40 35-87 41-122 8Z"/>
+  </g>
+
+  <rect x="0" y="665" width="1200" height="235" fill="#e3cba7"/>
+  <rect x="0" y="665" width="1200" height="14" fill="#d2b58c"/>
+  <g stroke="#d3b891" stroke-width="3" opacity=".6">
+    <path d="M0 742h1200"/>
+    <path d="M0 816h1200"/>
+  </g>
+
+  <g opacity=".9">
+    <path d="M165 690c-26-82 6-146 78-171 17 68-13 136-78 171Z" fill="#7ba05b"/>
+    <path d="M156 694c-58-12-84-58-65-103 48 8 78 49 65 103Z" fill="#5f8650"/>
+    <path d="M1032 700c29-84 89-121 152-99-29 64-87 102-152 99Z" fill="#7ba05b"/>
+  </g>
+  <g stroke="#4f775a" stroke-width="5" fill="none" stroke-linecap="round" opacity=".65">
+    <path d="M197 701c12-62 8-104 22-150"/>
+    <path d="M1050 707c-10-53-2-89-20-128"/>
+  </g>
+
+  <g>
+    <rect x="282" y="424" width="196" height="248" rx="44" fill="url(#vidrio2)" stroke="#829777" stroke-width="8"/>
+    <rect x="318" y="382" width="124" height="58" rx="18" fill="url(#cork2)" stroke="#9a7048" stroke-width="6"/>
+    <rect x="305" y="522" width="150" height="92" rx="14" fill="#fbf8ed" stroke="#c8b18c" stroke-width="4"/>
+    <g stroke="#b49a74" stroke-width="5" stroke-linecap="round">
+      <path d="M330 548h100"/>
+      <path d="M330 570h76"/>
+      <path d="M330 592h54"/>
+    </g>
+    <g fill="#9b7ab5">
+      <circle cx="328" cy="492" r="7"/><circle cx="348" cy="478" r="5"/><circle cx="365" cy="498" r="6"/>
+      <circle cx="386" cy="482" r="5"/><circle cx="406" cy="496" r="7"/><circle cx="428" cy="480" r="5"/>
+      <circle cx="443" cy="500" r="6"/><circle cx="334" cy="512" r="5"/><circle cx="376" cy="514" r="4"/>
+      <circle cx="420" cy="512" r="5"/>
+    </g>
+    <path d="M316 470c18 18 42 24 68 22 26 2 50-4 68-22" fill="none" stroke="#ffffff" stroke-width="6" opacity=".7"/>
+  </g>
+
+  <g>
+    <rect x="520" y="386" width="212" height="286" rx="46" fill="url(#vidrio2)" stroke="#829777" stroke-width="8"/>
+    <rect x="560" y="340" width="132" height="62" rx="18" fill="url(#cork2)" stroke="#9a7048" stroke-width="6"/>
+    <rect x="548" y="498" width="156" height="96" rx="14" fill="#fbf8ed" stroke="#c8b18c" stroke-width="4"/>
+    <g stroke="#b49a74" stroke-width="5" stroke-linecap="round">
+      <path d="M572 526h108"/>
+      <path d="M572 550h82"/>
+      <path d="M572 574h58"/>
+    </g>
+    <g fill="#e6b94f">
+      <circle cx="560" cy="452" r="8"/><circle cx="584" cy="436" r="6"/><circle cx="604" cy="456" r="7"/>
+      <circle cx="628" cy="438" r="6"/><circle cx="650" cy="454" r="8"/><circle cx="674" cy="436" r="6"/>
+      <circle cx="696" cy="456" r="7"/><circle cx="716" cy="442" r="5"/><circle cx="572" cy="470" r="5"/>
+      <circle cx="612" cy="474" r="6"/><circle cx="658" cy="472" r="5"/><circle cx="700" cy="474" r="4"/>
+    </g>
+    <path d="M558 430c26 18 56 24 86 20 28 4 56-2 84-20" fill="none" stroke="#ffffff" stroke-width="6" opacity=".7"/>
+  </g>
+
+  <g>
+    <rect x="778" y="458" width="184" height="214" rx="40" fill="url(#vidrio2)" stroke="#829777" stroke-width="8"/>
+    <rect x="812" y="418" width="116" height="54" rx="16" fill="url(#cork2)" stroke="#9a7048" stroke-width="6"/>
+    <rect x="800" y="546" width="140" height="82" rx="14" fill="#fbf8ed" stroke="#c8b18c" stroke-width="4"/>
+    <g stroke="#b49a74" stroke-width="5" stroke-linecap="round">
+      <path d="M824 570h92"/>
+      <path d="M824 592h64"/>
+    </g>
+    <g stroke="#5f8650" stroke-width="7" fill="none" stroke-linecap="round">
+      <path d="M822 526c12-38 36-56 62-70"/>
+      <path d="M860 522c-2-36 14-60 36-78"/>
+      <path d="M900 526c16-32 42-46 64-50"/>
+    </g>
+    <g fill="#7ba05b">
+      <ellipse cx="826" cy="506" rx="11" ry="22" transform="rotate(-38 826 506)"/>
+      <ellipse cx="852" cy="482" rx="10" ry="20" transform="rotate(-20 852 482)"/>
+      <ellipse cx="874" cy="464" rx="9" ry="19" transform="rotate(-40 874 464)"/>
+      <ellipse cx="918" cy="486" rx="10" ry="21" transform="rotate(34 918 486)"/>
+      <ellipse cx="938" cy="500" rx="9" ry="18" transform="rotate(24 938 500)"/>
+    </g>
+  </g>
+
+  <g transform="rotate(18 960 660)">
+    <rect x="944" y="480" width="28" height="230" rx="14" fill="#c99a63" stroke="#a5763f" stroke-width="5"/>
+    <ellipse cx="958" cy="480" rx="46" ry="26" fill="#dfb77f" stroke="#a5763f" stroke-width="5"/>
+    <ellipse cx="958" cy="480" rx="28" ry="13" fill="#c99a63"/>
+  </g>
+
+  <text x="62" y="822" font-family="Georgia, 'Times New Roman', serif" font-size="30" letter-spacing="12" fill="#3f6b4f" opacity=".78">EMARI</text>
+  <text x="62" y="856" font-family="Trebuchet MS, 'Segoe UI', sans-serif" font-size="17" letter-spacing="5" fill="#6d7f63">HIERBAS SELECCIONADAS</text>
+</svg>

@@ -1,0 +1,11 @@
+Options -Indexes
+
+<FilesMatch "^(config|db)\.php$">
+    Require all denied
+</FilesMatch>
+
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^v1/?$ v1.php [QSA,L]
+RewriteRule ^v1/(.+)$ v1.php?r=$1 [QSA,L]

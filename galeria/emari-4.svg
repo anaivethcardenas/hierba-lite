@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="titulo4 desc4">
+  <title id="titulo4">Pedidos y entregas de EMARI</title>
+  <desc id="desc4">Ilustración de una caja de pedido con lazo de yute, una taza de té y hojas naturales.</desc>
+  <defs>
+    <linearGradient id="fondo4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbf4e7"/>
+      <stop offset=".55" stop-color="#f3e7d2"/>
+      <stop offset="1" stop-color="#d9e3c9"/>
+    </linearGradient>
+    <linearGradient id="caja4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9ad76"/>
+      <stop offset="1" stop-color="#b9834c"/>
+    </linearGradient>
+    <linearGradient id="tapa4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e5c189"/>
+      <stop offset="1" stop-color="#c99a63"/>
+    </linearGradient>
+    <radialGradient id="luz4" cx=".5" cy=".38" r=".7">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#fondo4)"/>
+  <ellipse cx="600" cy="400" rx="520" ry="390" fill="url(#luz4)"/>
+  <circle cx="1020" cy="150" r="215" fill="#ffffff" opacity=".36"/>
+  <circle cx="120" cy="760" r="255" fill="#b9cda4" opacity=".3"/>
+
+  <g fill="#7ba05b" opacity=".8">
+    <path d="M180 650c-48-58-42-118 10-156 30 52 26 112-10 156Z"/>
+    <path d="M176 666c-56-8-88-48-74-92 46 4 76 42 74 92Z" opacity=".75"/>
+    <path d="M1010 630c42-62 100-80 150-54-34 54-92 76-150 54Z"/>
+    <path d="M1060 692c-6-64 30-108 78-114 4 56-28 100-78 114Z" opacity=".7"/>
+  </g>
+  <g stroke="#4f775a" stroke-width="5" fill="none" stroke-linecap="round" opacity=".6">
+    <path d="M205 660c8-48 4-84 4-116"/>
+    <path d="M1084 668c-14-44-16-74-22-106"/>
+  </g>
+
+  <rect x="0" y="690" width="1200" height="210" fill="#dfc39d"/>
+  <rect x="0" y="690" width="1200" height="14" fill="#ceb087"/>
+  <g stroke="#cfb28b" stroke-width="3" opacity=".55">
+    <path d="M0 758h1200"/>
+    <path d="M0 824h1200"/>
+  </g>
+
+  <g>
+    <path d="M398 500h404v204H398Z" fill="url(#caja4)" stroke="#9d6c3c" stroke-width="8"/>
+    <path d="M398 500l-32-72h150l24 72Z" fill="url(#tapa4)" stroke="#9d6c3c" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M802 500l32-72H684l-24 72Z" fill="url(#tapa4)" stroke="#9d6c3c" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M500 500v204M700 500v204" stroke="#a5763f" stroke-width="4" opacity=".45"/>
+    <rect x="576" y="428" width="48" height="276" fill="#5f8650" opacity=".95"/>
+    <rect x="398" y="560" width="404" height="44" fill="#5f8650" opacity=".95"/>
+    <path d="M576 428c-46-26-62-62-38-92 44 10 62 48 38 92Z" fill="#6f925a"/>
+    <path d="M624 428c46-26 62-62 38-92-44 10-62 48-38 92Z" fill="#6f925a"/>
+    <ellipse cx="600" cy="430" rx="28" ry="16" fill="#4f775a"/>
+    <path d="M420 524h88M696 524h64" stroke="#f1d4a8" stroke-width="5" stroke-linecap="round" opacity=".7"/>
+  </g>
+
+  <g>
+    <ellipse cx="248" cy="668" rx="86" ry="18" fill="#b99b72" opacity=".45"/>
+    <path d="M194 520h108l-12 136c-2 18-82 18-84 0Z" fill="#fdfbf3" stroke="#7c9570" stroke-width="8"/>
+    <ellipse cx="248" cy="520" rx="54" ry="16" fill="#c98b4b" stroke="#7c9570" stroke-width="8"/>
+    <path d="M302 548c40-6 44 48 6 54" fill="none" stroke="#7c9570" stroke-width="9" stroke-linecap="round"/>
+    <g fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity=".7">
+      <path d="M226 486c-16-24 10-42 0-64"/>
+      <path d="M264 480c-14-22 8-38 0-58"/>
+    </g>
+  </g>
+
+  <g>
+    <ellipse cx="916" cy="672" rx="110" ry="22" fill="#b99b72" opacity=".45"/>
+    <rect x="846" y="500" width="140" height="164" rx="16" fill="#e9d6b8" stroke="#9d6c3c" stroke-width="7"/>
+    <rect x="846" y="486" width="140" height="34" rx="10" fill="#7ba05b" stroke="#5f8650" stroke-width="5"/>
+    <rect x="878" y="552" width="76" height="64" rx="8" fill="#f7f2e4" stroke="#c8b18c" stroke-width="4"/>
+    <g stroke="#b49a74" stroke-width="4" stroke-linecap="round">
+      <path d="M892 574h48"/>
+      <path d="M892 592h32"/>
+    </g>
+    <path d="M986 528c32-10 40 30 10 38" fill="none" stroke="#9d6c3c" stroke-width="7" stroke-linecap="round"/>
+  </g>
+
+  <text x="62" y="822" font-family="Georgia, 'Times New Roman', serif" font-size="30" letter-spacing="12" fill="#3f6b4f" opacity=".78">EMARI</text>
+  <text x="62" y="856" font-family="Trebuchet MS, 'Segoe UI', sans-serif" font-size="17" letter-spacing="5" fill="#6d7f63">PEDIDOS Y ENTREGAS</text>
+</svg>

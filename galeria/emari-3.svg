@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-labelledby="titulo3 desc3">
+  <title id="titulo3">El espacio de EMARI</title>
+  <desc id="desc3">Ilustración de una tienda acogedora de productos naturales con toldo, plantas y escaparate.</desc>
+  <defs>
+    <linearGradient id="fondo3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f3e6"/>
+      <stop offset=".5" stop-color="#eee8d7"/>
+      <stop offset="1" stop-color="#d8e2c8"/>
+    </linearGradient>
+    <linearGradient id="pared3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf6e9"/>
+      <stop offset="1" stop-color="#f1e8d4"/>
+    </linearGradient>
+    <linearGradient id="madera3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9b98c"/>
+      <stop offset="1" stop-color="#b98c5c"/>
+    </linearGradient>
+    <radialGradient id="luz3" cx=".5" cy=".35" r=".7">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".7"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="900" fill="url(#fondo3)"/>
+  <ellipse cx="600" cy="390" rx="540" ry="400" fill="url(#luz3)"/>
+  <circle cx="1010" cy="150" r="220" fill="#ffffff" opacity=".35"/>
+  <circle cx="130" cy="770" r="260" fill="#b9cda4" opacity=".3"/>
+
+  <ellipse cx="600" cy="730" rx="470" ry="46" fill="#b9a17c" opacity=".35"/>
+
+  <rect x="186" y="170" width="828" height="560" rx="26" fill="url(#pared3)" stroke="#cdbd9f" stroke-width="6"/>
+  <rect x="186" y="170" width="828" height="34" rx="17" fill="#e7dcc5"/>
+
+  <g>
+    <rect x="176" y="228" width="848" height="86" rx="12" fill="#7ba05b"/>
+    <g fill="#f4f6ec">
+      <path d="M176 314h106v-86H176Z" opacity=".92"/>
+      <path d="M388 314h106v-86H388Z" opacity=".92"/>
+      <path d="M600 314h106v-86H600Z" opacity=".92"/>
+      <path d="M812 314h106v-86H812Z" opacity=".92"/>
+      <path d="M918 314h106v-86H918Z" opacity=".92"/>
+    </g>
+    <path d="M176 314h848v26c0 18-15 30-30 30H206c-15 0-30-12-30-30Z" fill="#5f8650"/>
+    <g fill="#6f925a">
+      <circle cx="200" cy="370" r="24"/><circle cx="288" cy="370" r="24"/><circle cx="376" cy="370" r="24"/>
+      <circle cx="464" cy="370" r="24"/><circle cx="552" cy="370" r="24"/><circle cx="640" cy="370" r="24"/>
+      <circle cx="728" cy="370" r="24"/><circle cx="816" cy="370" r="24"/><circle cx="904" cy="370" r="24"/>
+      <circle cx="992" cy="370" r="24"/>
+    </g>
+  </g>
+
+  <rect x="248" y="438" width="430" height="250" rx="14" fill="#dce9cf" stroke="#8ba27a" stroke-width="10"/>
+  <g stroke="#b9a17c" stroke-width="5" opacity=".7">
+    <path d="M248 506h430"/>
+    <path d="M248 582h430"/>
+  </g>
+  <g>
+    <rect x="278" y="456" width="48" height="42" rx="8" fill="#f6d98c" stroke="#b98c5c" stroke-width="4"/>
+    <rect x="344" y="448" width="42" height="50" rx="8" fill="#d9a3a3" stroke="#b98c5c" stroke-width="4"/>
+    <rect x="404" y="458" width="54" height="40" rx="8" fill="#a9c78f" stroke="#b98c5c" stroke-width="4"/>
+    <rect x="482" y="450" width="44" height="48" rx="8" fill="#c6b3d9" stroke="#b98c5c" stroke-width="4"/>
+    <circle cx="574" cy="476" r="22" fill="#7ba05b"/>
+    <rect x="626" y="458" width="30" height="40" rx="5" fill="#e3c99b" stroke="#b98c5c" stroke-width="4"/>
+    <rect x="292" y="526" width="54" height="48" rx="8" fill="#b8cf9f" stroke="#b98c5c" stroke-width="4"/>
+    <rect x="368" y="520" width="44" height="54" rx="8" fill="#e8b56b" stroke="#b98c5c" stroke-width="4"/>
+    <rect x="434" y="530" width="60" height="44" rx="8" fill="#c9d8b8" stroke="#b98c5c" stroke-width="4"/>
+    <circle cx="542" cy="552" r="25" fill="#7ba05b"/>
+    <rect x="592" y="526" width="46" height="48" rx="8" fill="#d8b184" stroke="#b98c5c" stroke-width="4"/>
+    <g fill="#5f8650">
+      <path d="M604 500c-18-26-10-48 12-60 10 24 6 46-12 60Z"/>
+      <path d="M620 504c0-30 16-46 38-48-4 26-18 44-38 48Z"/>
+    </g>
+  </g>
+  <rect x="580" y="612" width="96" height="60" rx="8" fill="#e6d7bd" stroke="#b98c5c" stroke-width="5"/>
+
+  <g>
+    <rect x="744" y="438" width="196" height="278" rx="14" fill="#c9a575" stroke="#9a7048" stroke-width="8"/>
+    <rect x="768" y="462" width="148" height="146" rx="8" fill="#dce9cf" stroke="#8ba27a" stroke-width="5"/>
+    <g fill="#7ba05b">
+      <circle cx="812" cy="520" r="22"/>
+      <circle cx="868" cy="510" r="27"/>
+      <path d="M792 558c20-20 48-22 70-4-20 20-48 24-70 4Z"/>
+    </g>
+    <circle cx="896" cy="606" r="8" fill="#f4e2b8" stroke="#9a7048" stroke-width="4"/>
+    <rect x="744" y="682" width="196" height="34" rx="10" fill="#b98c5c"/>
+  </g>
+
+  <g>
+    <rect x="952" y="586" width="54" height="72" rx="10" fill="#d9b98c" stroke="#a5763f" stroke-width="5"/>
+    <g fill="#5f8650">
+      <path d="M978 560c-26-30-22-65 4-86 22 27 22 61-4 86Z"/>
+      <path d="M980 564c24-24 54-24 70 0-24 20-52 20-70 0Z"/>
+      <path d="M974 566c-28-10-44-34-36-58 26 8 42 30 36 58Z"/>
+    </g>
+  </g>
+
+  <g>
+    <path d="M226 750c-40-58-26-116 28-142 22 50 12 108-28 142Z" fill="#7ba05b"/>
+    <path d="M226 754c-52 2-88-30-82-72 44-2 82 26 82 72Z" fill="#5f8650"/>
+    <path d="M196 756h74l-10 66h-54Z" fill="#c99a63" stroke="#a5763f" stroke-width="5"/>
+  </g>
+  <g>
+    <path d="M986 754c30-54 70-74 112-56-22 42-64 66-112 56Z" fill="#7ba05b"/>
+    <path d="M972 760c-8-46 14-78 50-84 8 40-12 74-50 84Z" fill="#5f8650"/>
+    <path d="M950 762h78l-10 62h-58Z" fill="#c99a63" stroke="#a5763f" stroke-width="5"/>
+  </g>
+
+  <g>
+    <rect x="510" y="382" width="180" height="52" rx="10" fill="#3f6b4f"/>
+    <text x="600" y="418" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="28" letter-spacing="8" fill="#f4f6ec">EMARI</text>
+  </g>
+
+  <text x="62" y="822" font-family="Georgia, 'Times New Roman', serif" font-size="30" letter-spacing="12" fill="#3f6b4f" opacity=".78">EMARI</text>
+  <text x="62" y="856" font-family="Trebuchet MS, 'Segoe UI', sans-serif" font-size="17" letter-spacing="5" fill="#6d7f63">NUESTRO ESPACIO</text>
+</svg>

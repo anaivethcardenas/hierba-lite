@@ -1,0 +1,842 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Herbalife | Hierbas naturales e infusiones de EMARI</title>
+  <meta name="description" content="Guía de hierbas naturales e infusiones de EMARI: preparaciones, temporizador, mezclas, recetas y galería de productos para tu bienestar diario.">
+  <meta name="theme-color" content="#3f6b4f">
+  <meta name="application-name" content="Herbalife Hierbas EMARI">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Herbalife">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="EMARI">
+  <link rel="canonical" href="http://localhost/hierba-lite/">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles-cliente.css">
+
+  <!-- ============ Exposición de la app (Open Graph / Twitter / SEO) ============ -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Hierba Lite · Herbalife EMARI">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:title" content="Herbalife · Hierbas naturales e infusiones de EMARI">
+  <meta property="og:description" content="Aplicación web progresiva con hierbas, temporizador de infusión, mezcla del día, diario, galería y datos del servidor. Funciona sin conexión.">
+  <meta property="og:image" content="icons/icon-512.png">
+  <meta property="og:url" content="http://localhost/hierba-lite/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Herbalife · Hierbas naturales e infusiones de EMARI">
+  <meta name="twitter:description" content="PWA de bienestar: hierbas, infusiones, temporizador y galería EMARI.">
+  <meta name="twitter:image" content="icons/icon-512.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Herbalife · Hierbas naturales de EMARI",
+    "alternateName": "Hierba Lite",
+    "applicationCategory": "HealthApplication",
+    "operatingSystem": "Cualquiera (PWA)",
+    "inLanguage": "es-MX",
+    "description": "Aplicación web progresiva con hierbas naturales, temporizador de infusión, mezcla del día, diario de infusiones, galería EMARI y datos del servidor.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "MXN" }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ===================== PANTALLA DE SPLASH ===================== -->
+  <div class="splash" id="splash" role="status" aria-live="polite" aria-label="Cargando la aplicación">
+    <div class="splash__caja">
+      <span class="splash__hoja splash__hoja--uno" aria-hidden="true">🌿</span>
+      <span class="splash__hoja splash__hoja--dos" aria-hidden="true">🍃</span>
+      <span class="splash__hoja splash__hoja--tres" aria-hidden="true">🌱</span>
+      <p class="splash__marca">Herba<span>life</span></p>
+      <p class="splash__lema">Hierbas naturales · Tés e infusiones · EMARI</p>
+      <div class="splash__barra" aria-hidden="true"><span id="splashRelleno"></span></div>
+      <p class="splash__estado" id="splashEstado">Preparando tu taza…</p>
+    </div>
+  </div>
+
+  <!-- ===================== HOME / PORTADA ===================== -->
+  <header class="portada" id="inicio">
+    <span class="portada__hoja portada__hoja--uno" aria-hidden="true">🌿</span>
+    <span class="portada__hoja portada__hoja--dos" aria-hidden="true">🍃</span>
+    <span class="portada__hoja portada__hoja--tres" aria-hidden="true">🌱</span>
+
+    <p class="portada__sello">🌿 Bienestar natural · Tés e infusiones</p>
+
+    <h1>Herba<span>life</span></h1>
+
+    <p class="portada__lema">Hierbas naturales · Tés e infusiones · Bienestar diario</p>
+
+    <p class="portada__descripcion">
+      Descubre <strong><span id="contadorHierbas">6</span> hierbas seleccionadas</strong>,
+      <strong>agrega los tés que quieras</strong> (por ejemplo, té de canela),
+      <strong>edítalos</strong> cuando necesites y <strong>guárdalos en tu navegador</strong>,
+      siempre con un <strong>aviso</strong> cuando se guarden. También puedes poner en marcha el
+      <strong>temporizador</strong>, crear <strong>tu mezcla del día</strong> y anotar cada taza en
+      tu <strong>diario de infusiones</strong>: la guía perfecta para tus mañanas y tus noches.
+    </p>
+
+    <nav class="acciones" aria-label="Acciones principales">
+      <a class="boton" href="#inicio">🏠 Inicio</a>
+      <a class="boton boton--relleno" href="#hierbas">Ver hierbas</a>
+      <a class="boton" href="#galeria">📷 Galería EMARI</a>
+      <a class="boton" href="#temporizador">⏱ Temporizador</a>
+      <a class="boton" href="#mezcla">🫖 Mi mezcla (<span id="contadorMezcla">0</span>)</a>
+      <a class="boton" href="#diario">☕ Mis infusiones (<span id="contador">0</span>)</a>
+      <a class="boton" href="#nuevo-te">➕ Agregar mi té</a>
+      <a class="boton" href="#servidor">📡 Datos del servidor</a>
+      <a class="boton" href="#mi-cuenta">👤 Mi cuenta HIERBALITE</a>
+      <a class="boton" href="#dispositivo">📱 Mi dispositivo</a>
+      <a class="boton" href="#comentarios">💬 Comentarios</a>
+      <button id="btnCompartir" class="boton boton--compartir" type="button">🔗 Compartir app</button>
+      <button id="btnInstalar" class="boton boton--instalar" type="button" hidden>📥 Instalar app</button>
+    </nav>
+
+    <p class="aviso-instalar" id="avisoInstalar" role="status" aria-live="polite" hidden>
+      ✓ ¡App instalada! Ya puedes abrir Herbalife desde tu escritorio o pantalla de inicio.
+    </p>
+
+    <ul class="promo">
+      <li>✦ <span id="contadorHierbasPromo">6</span> hierbas seleccionadas</li>
+      <li>✦ Tú agregas y editas los tuyos</li>
+      <li>✦ Receta nueva cada semana</li>
+      <li>✦ Tu mezcla lista en un clic</li>
+    </ul>
+  </header>
+
+  <main>
+
+    <!-- ===================== GALERÍA EMARI ===================== -->
+    <section class="seccion" id="galeria">
+      <p class="galeria-emari__sello">EMARI · Productos naturales</p>
+      <h2><span aria-hidden="true">📷</span> Conoce EMARI</h2>
+      <p class="seccion__bajada">
+        Cuatro imágenes de nuestro catálogo, nuestro espacio y la forma en que preparamos cada
+        pedido. Un adelanto de lo que encontrarás en <strong>EMARI</strong>.
+      </p>
+
+      <div class="galeria-emari" id="galeriaEmari">
+        <figure class="galeria-emari__item" data-slot="1">
+          <button class="galeria-emari__marco" type="button" data-ampliar
+                  aria-label="Ampliar imagen: Tés e infusiones">
+            <img src="galeria/emari-1.svg" alt="Tés e infusiones de EMARI"
+                 width="1200" height="900" loading="eager">
+            <span class="galeria-emari__zoom" aria-hidden="true">⤢</span>
+          </button>
+          <figcaption>
+            <h3 class="galeria-emari__titulo">Tés e infusiones</h3>
+            <p class="galeria-emari__texto">Preparaciones artesanales con hierbas seleccionadas
+              para acompañar tus mañanas y tus noches.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="galeria-emari__item" data-slot="2">
+          <button class="galeria-emari__marco" type="button" data-ampliar
+                  aria-label="Ampliar imagen: Hierbas naturales">
+            <img src="galeria/emari-2.svg" alt="Hierbas naturales seleccionadas por EMARI"
+                 width="1200" height="900" loading="lazy">
+            <span class="galeria-emari__zoom" aria-hidden="true">⤢</span>
+          </button>
+          <figcaption>
+            <h3 class="galeria-emari__titulo">Hierbas naturales</h3>
+            <p class="galeria-emari__texto">Romero, lavanda, manzanilla y más, conservadas con
+              cuidado para que disfrutes todo su aroma.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="galeria-emari__item" data-slot="3">
+          <button class="galeria-emari__marco" type="button" data-ampliar
+                  aria-label="Ampliar imagen: Nuestro espacio">
+            <img src="galeria/emari-3.svg" alt="El espacio de EMARI"
+                 width="1200" height="900" loading="lazy">
+            <span class="galeria-emari__zoom" aria-hidden="true">⤢</span>
+          </button>
+          <figcaption>
+            <h3 class="galeria-emari__titulo">Nuestro espacio</h3>
+            <p class="galeria-emari__texto">Un rincón cálido pensado para descubrir nuevos
+              sabores y llevarte lo mejor de EMARI.</p>
+          </figcaption>
+        </figure>
+
+        <figure class="galeria-emari__item" data-slot="4">
+          <button class="galeria-emari__marco" type="button" data-ampliar
+                  aria-label="Ampliar imagen: Pedidos y entregas">
+            <img src="galeria/emari-4.svg" alt="Pedidos y entregas de EMARI"
+                 width="1200" height="900" loading="lazy">
+            <span class="galeria-emari__zoom" aria-hidden="true">⤢</span>
+          </button>
+          <figcaption>
+            <h3 class="galeria-emari__titulo">Pedidos y entregas</h3>
+            <p class="galeria-emari__texto">Preparamos tu pedido con dedicación para que recibas
+              tus productos favoritos donde los necesites.</p>
+          </figcaption>
+        </figure>
+      </div>
+
+      <p class="galeria-emari__admin">
+        <a href="admin/galeria.php">Administrar estas imágenes</a>
+      </p>
+    </section>
+
+    <!-- ===================== HIERBAS ===================== -->
+    <section class="seccion" id="hierbas">
+      <h2><span aria-hidden="true">🌿</span> Hierbas del mes</h2>
+      <p class="seccion__bajada">
+        Busca por nombre o filtra por propiedad. Pulsa <strong>“Ver preparación”</strong> para
+        abrir la ficha, <strong>“Temporizar”</strong> para arrancar el reloj de esa infusión y
+        <strong>“Preparé esta”</strong> para apuntarla en tu diario. Los tés que agregues
+        aparecen aquí con el sello <strong>“Tu té”</strong> y puedes
+        <strong>editarlos</strong> o <strong>eliminarlos</strong> cuando quieras.
+      </p>
+
+      <div class="herramientas">
+        <div class="buscador">
+          <input id="buscador" type="search"
+                 placeholder="🔎 Buscar hierba: manzanilla, digestión, relajante…"
+                 aria-label="Buscar hierba por nombre o efecto" autocomplete="off">
+        </div>
+
+        <div class="chips" id="chips" role="group" aria-label="Filtrar hierbas por propiedad">
+          <button class="chip activa" type="button" data-prop="todas">Todas</button>
+          <button class="chip" type="button" data-prop="calma">Calmantes</button>
+          <button class="chip" type="button" data-prop="digestion">Digestivas</button>
+          <button class="chip" type="button" data-prop="energia">Energizantes</button>
+          <button class="chip" type="button" data-prop="defensas">Defensas</button>
+        </div>
+
+        <p class="resultados" id="resultados">Las 6 hierbas a la vista</p>
+      </div>
+
+      <div class="rejilla" id="rejillaHierbas">
+
+        <article class="ficha" data-id="manzanilla">
+          <div class="ficha__emoji" aria-hidden="true">🌼</div>
+          <h3>Manzanilla</h3>
+          <p class="ficha__alias">“La calma en taza”</p>
+          <p class="ficha__texto">Flor aromática clásica para los días de nervios y para
+            conciliar el sueño por la noche.</p>
+          <div class="ficha__extra oculto" hidden>
+            <p><strong>Preparación:</strong> 1 cucharada de flores en 250 ml de agua a 90 °C,
+              5 minutos tapada, colar y beber tibia.</p>
+            <p><strong>Dato:</strong> se toma mejor después de la cena y sin endulzar para
+              aprovechar su sabor dulce natural.</p>
+          </div>
+          <div class="ficha__acciones">
+            <button class="boton boton--mini" type="button" data-ver>Ver preparación</button>
+            <button class="boton boton--mini" type="button" data-temporizar>⏱ Temporizar</button>
+            <button class="boton boton--mini boton--mezcla" type="button" data-mezclar>🫖 Añadir a mezcla</button>
+            <button class="boton boton--mini boton--preparada" type="button" data-preparada>☕ Preparé esta</button>
+          </div>
+        </article>
+
+        <article class="ficha" data-id="menta">
+          <div class="ficha__emoji" aria-hidden="true">🌿</div>
+          <h3>Menta</h3>
+          <p class="ficha__alias">“Digestión ligera”</p>
+          <p class="ficha__texto">Hoja refrescante que ayuda con la pesadez después de las
+            comidas y despeja la cabeza.</p>
+          <div class="ficha__extra oculto" hidden>
+            <p><strong>Preparación:</strong> 8 hojas frescas (o 1 cucharada seca) en 250 ml de
+              agua hirviendo, 5 minutos <em>tapada</em> para conservar los aceites.</p>
+            <p><strong>Dato:</strong> si la dejas enfriar y la cubres, conserva más aroma.</p>
+          </div>
+          <div class="ficha__acciones">
+            <button class="boton boton--mini" type="button" data-ver>Ver preparación</button>
+            <button class="boton boton--mini" type="button" data-temporizar>⏱ Temporizar</button>
+            <button class="boton boton--mini boton--mezcla" type="button" data-mezclar>🫖 Añadir a mezcla</button>
+            <button class="boton boton--mini boton--preparada" type="button" data-preparada>☕ Preparé esta</button>
+          </div>
+        </article>
+
+        <article class="ficha" data-id="jengibre">
+          <div class="ficha__emoji" aria-hidden="true">🫚</div>
+          <h3>Jengibre</h3>
+          <p class="ficha__alias">“La raíz caliente”</p>
+          <p class="ficha__texto">Raíz picante ideal para los días fríos; acompaña en
+            momentos de náuseas o malestar estomacal.</p>
+          <div class="ficha__extra oculto" hidden>
+            <p><strong>Preparación:</strong> 3 rodajas finas en 250 ml de agua, hervir 10
+              minutos a fuego bajo y colar.</p>
+            <p><strong>Dato:</strong> con un poco de limón y miel se vuelve una bebida
+              reconfortante en invierno.</p>
+          </div>
+          <div class="ficha__acciones">
+            <button class="boton boton--mini" type="button" data-ver>Ver preparación</button>
+            <button class="boton boton--mini" type="button" data-temporizar>⏱ Temporizar</button>
+            <button class="boton boton--mini boton--mezcla" type="button" data-mezclar>🫖 Añadir a mezcla</button>
+            <button class="boton boton--mini boton--preparada" type="button" data-preparada>☕ Preparé esta</button>
+          </div>
+        </article>
+
+        <article class="ficha" data-id="lavanda">
+          <div class="ficha__emoji" aria-hidden="true">💜</div>
+          <h3>Lavanda</h3>
+          <p class="ficha__alias">“El aroma que relaja”</p>
+          <p class="ficha__texto">Flores violetas de aroma intenso, tradicionales para
+            descansar y bajar el ritmo de la tarde.</p>
+          <div class="ficha__extra oculto" hidden>
+            <p><strong>Preparación:</strong> una pizca de flores (1 cdta.) en 250 ml de agua
+              a 90 °C, 3 minutos; no excederse porque amarga.</p>
+            <p><strong>Dato:</strong> un puñado seco en el cajón también perfuma la ropa.</p>
+          </div>
+          <div class="ficha__acciones">
+            <button class="boton boton--mini" type="button" data-ver>Ver preparación</button>
+            <button class="boton boton--mini" type="button" data-temporizar>⏱ Temporizar</button>
+            <button class="boton boton--mini boton--mezcla" type="button" data-mezclar>🫖 Añadir a mezcla</button>
+            <button class="boton boton--mini boton--preparada" type="button" data-preparada>☕ Preparé esta</button>
+          </div>
+        </article>
+
+        <article class="ficha" data-id="calendula">
+          <div class="ficha__emoji" aria-hidden="true">🌻</div>
+          <h3>Caléndula</h3>
+          <p class="ficha__alias">“Flor de la piel”</p>
+          <p class="ficha__texto">Flores anaranjadas conocidas por su uso suave en
+            enjuagues bucales e infusiones ligeras.</p>
+          <div class="ficha__extra oculto" hidden>
+            <p><strong>Preparación:</strong> 2 cucharadas de pétalos en 250 ml de agua
+              hirviendo, 10 minutos, colar.</p>
+            <p><strong>Dato:</strong> templada sirve como enjuague; siempre conviene
+              consultar a un profesional de salud.</p>
+          </div>
+          <div class="ficha__acciones">
+            <button class="boton boton--mini" type="button" data-ver>Ver preparación</button>
+            <button class="boton boton--mini" type="button" data-temporizar>⏱ Temporizar</button>
+            <button class="boton boton--mini boton--mezcla" type="button" data-mezclar>🫖 Añadir a mezcla</button>
+            <button class="boton boton--mini boton--preparada" type="button" data-preparada>☕ Preparé esta</button>
+          </div>
+        </article>
+
+        <article class="ficha" data-id="romero">
+          <div class="ficha__emoji" aria-hidden="true">🌲</div>
+          <h3>Romero</h3>
+          <p class="ficha__alias">“La hierba del recuerdo”</p>
+          <p class="ficha__texto">Aromática de cocina que también se infusiona: sabor
+            potente y frescura de monte.</p>
+          <div class="ficha__extra oculto" hidden>
+            <p><strong>Preparación:</strong> 1 ramita pequeña en 250 ml de agua hirviendo,
+              5 minutos; combina bien con toronja.</p>
+            <p><strong>Dato:</strong> en la antigüedad se colgaba en las casas por su aroma
+              persistente.</p>
+          </div>
+          <div class="ficha__acciones">
+            <button class="boton boton--mini" type="button" data-ver>Ver preparación</button>
+            <button class="boton boton--mini" type="button" data-temporizar>⏱ Temporizar</button>
+            <button class="boton boton--mini boton--mezcla" type="button" data-mezclar>🫖 Añadir a mezcla</button>
+            <button class="boton boton--mini boton--preparada" type="button" data-preparada>☕ Preparé esta</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== DATOS DEL SERVIDOR (VISTA REMOTA) ===================== -->
+    <section class="seccion panel" id="servidor">
+      <h2><span aria-hidden="true">📡</span> Datos del servidor</h2>
+      <p class="seccion__bajada">
+        Esta sección se pinta con información que <strong>genera PHP en el servidor</strong>
+        (<code>api/hierbas.php</code>): son las <strong>vistas generadas del lado del servidor</strong>,
+        mientras que las fichas, el diario y los comentarios los pinta el
+        <strong>cliente con JavaScript</strong>. Si te quedas <strong>sin conexión</strong>, la app
+        usa la copia guardada en la <strong>caché del service worker</strong>.
+      </p>
+
+      <p class="estado-remoto" id="estadoRemoto" role="status" aria-live="polite">
+        🔄 Consultando al servidor…
+      </p>
+
+      <div class="rejilla rejilla--remota" id="cajaServidor">
+        <p class="remoto__vacio" id="remotoVacio">Cargando los datos del servidor…</p>
+      </div>
+
+      <div class="ficha ficha--receta-remota" id="recetaServidor" hidden>
+        <div class="ficha__emoji" aria-hidden="true">🫖</div>
+        <h3 id="recetaServidorTitulo">Receta del día</h3>
+        <ol class="receta__pasos" id="recetaServidorPasos"></ol>
+        <p class="ficha__meta" id="recetaServidorMeta"></p>
+      </div>
+
+      <div class="acciones">
+        <button id="btnRecargarServidor" class="boton" type="button">🔄 Volver a consultar al servidor</button>
+        <a class="boton boton--relleno" target="_blank" rel="noopener"
+           href="api/hierbas.php?formato=pagina">🖥 Ver vista pintada por PHP</a>
+        <a class="boton" target="_blank" rel="noopener"
+           href="api/hierbas.php?formato=json">🧾 Ver JSON del servidor</a>
+        <a class="boton" target="_blank" rel="noopener"
+           href="api/hierbas.php?formato=html">📄 Ver HTML del servidor</a>
+      </div>
+    </section>
+
+    <!-- ===================== MI CUENTA HIERBALITE (API v1 + OUTBOX) ===================== -->
+    <section class="seccion panel" id="mi-cuenta">
+      <h2><span aria-hidden="true">👤</span> Mi cuenta HIERBALITE</h2>
+      <p class="seccion__bajada">
+        Regístrate o entra con tu cuenta de cliente para ver tu perfil, el catálogo de EMARI,
+        tus solicitudes y tus notificaciones. Las solicitudes se guardan primero en
+        <strong>IndexedDB</strong> y se envían a MySQL con una clave idempotente: si te quedas sin
+        red, quedan <strong>pendientes</strong> y se envían solas al volver la conexión.
+      </p>
+
+      <div class="cliente-rejilla">
+        <article class="cliente-tarjeta" id="clienteAcceso">
+          <h3>Acceso de cliente</h3>
+          <form id="formLoginCliente" class="cliente-forma">
+            <label>Correo<input id="campoLoginEmail" type="email" required autocomplete="username"></label>
+            <label>Contraseña<input id="campoLoginClave" type="password" required minlength="8" autocomplete="current-password"></label>
+            <button class="boton boton--relleno" type="submit">Entrar</button>
+          </form>
+          <hr>
+          <form id="formRegistroCliente" class="cliente-forma">
+            <label>Nombre<input id="campoRegistroNombre" required maxlength="100" autocomplete="name"></label>
+            <label>Correo<input id="campoRegistroEmail" type="email" required autocomplete="email"></label>
+            <label>Contraseña<input id="campoRegistroClave" type="password" required minlength="8" autocomplete="new-password"></label>
+            <button class="boton" type="submit">Crear cuenta</button>
+          </form>
+          <p id="mensajeAccesoCliente" class="cliente-mensaje" role="status" hidden></p>
+        </article>
+
+        <article class="cliente-tarjeta" id="clientePerfil" hidden>
+          <h3>Tu perfil</h3>
+          <p><strong id="perfilNombre"></strong> · <span id="perfilCorreo"></span></p>
+          <p>Rol: <span id="perfilRol"></span> · guardado en MySQL</p>
+          <form id="formPerfilCliente" class="cliente-forma">
+            <label>Nombre<input id="campoPerfilNombre" required maxlength="100"></label>
+            <label>Teléfono<input id="campoPerfilTelefono" maxlength="30" autocomplete="tel"></label>
+            <label>Dirección<input id="campoPerfilDireccion" maxlength="255" autocomplete="street-address"></label>
+            <button class="boton boton--mini" type="submit">Guardar perfil</button>
+          </form>
+          <button id="btnSalirCliente" class="boton boton--mini" type="button">Cerrar sesión</button>
+          <p id="mensajePerfilCliente" class="cliente-mensaje" role="status" hidden></p>
+        </article>
+
+        <article class="cliente-tarjeta">
+          <h3>Nueva solicitud</h3>
+          <form id="formSolicitudCliente" class="cliente-forma">
+            <label>Tipo
+              <select id="campoSolicitudTipo">
+                <option value="pedido">Pedido</option>
+                <option value="contacto">Contacto</option>
+                <option value="sugerencia">Sugerencia</option>
+              </select>
+            </label>
+            <label>Producto<select id="campoSolicitudProducto"><option value="">Sin producto concreto</option></select></label>
+            <label>Cantidad<input id="campoSolicitudCantidad" type="number" min="1" max="99" value="1"></label>
+            <label>Mensaje<textarea id="campoSolicitudMensaje" required maxlength="2000" rows="3"></textarea></label>
+            <label>Dirección de entrega<input id="campoSolicitudDireccion" maxlength="255"></label>
+            <button class="boton boton--relleno" type="submit">Enviar solicitud</button>
+          </form>
+          <p id="estadoSyncCliente" class="cliente-mensaje" role="status">Consultando el outbox…</p>
+          <button id="btnSincronizarCliente" class="boton boton--mini" type="button">🔄 Sincronizar ahora</button>
+          <p id="mensajeSolicitudCliente" class="cliente-mensaje" role="status" hidden></p>
+        </article>
+
+        <article class="cliente-tarjeta">
+          <h3>Mis notificaciones</h3>
+          <ul id="notificacionesCliente" class="cliente-lista"><li>Carga tu sesión para verlas.</li></ul>
+        </article>
+
+        <article class="cliente-tarjeta">
+          <h3>Mis solicitudes</h3>
+          <ul id="solicitudesCliente" class="cliente-lista"><li>Carga tu sesión para verlas.</li></ul>
+        </article>
+
+        <article class="cliente-tarjeta">
+          <h3>Catálogo EMARI</h3>
+          <ul id="catalogoCliente" class="cliente-lista"><li>Cargando catálogo…</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== AGREGAR / EDITAR TÉ ===================== -->
+    <section class="seccion panel" id="nuevo-te">
+      <h2><span aria-hidden="true">➕</span> Agrega o edita tu té</h2>
+      <p class="seccion__bajada">
+        Escribe un té nuevo (por ejemplo, <strong>té de canela</strong>) o pulsa
+        <strong>“✏️ Editar”</strong> en cualquier ficha tuya para cambiar sus datos.
+        Todo se <strong>guarda en tu navegador</strong> —funciona sin conexión— y recibirás un
+        <strong>aviso</strong> cada vez que se guarde.
+      </p>
+
+      <form id="formTe" class="formulario-te" novalidate>
+        <input type="hidden" id="teId">
+
+        <div class="formulario-te__fila">
+          <p class="campo">
+            <label for="teNombre">Nombre del té *</label>
+            <input id="teNombre" type="text" maxlength="50" required
+                   placeholder="Ej. Té de canela" list="sugerenciasTe" autocomplete="off">
+            <datalist id="sugerenciasTe">
+              <option value="Té de canela"></option>
+              <option value="Té verde"></option>
+              <option value="Té de hibisco"></option>
+              <option value="Té de eucalipto"></option>
+              <option value="Té de tila"></option>
+              <option value="Té negro"></option>
+            </datalist>
+          </p>
+          <p class="campo">
+            <label for="teAlias">Frase corta <span>(opcional)</span></label>
+            <input id="teAlias" type="text" maxlength="45"
+                   placeholder='Ej. "El toque dulce"'>
+          </p>
+        </div>
+
+        <div class="formulario-te__fila">
+          <p class="campo">
+            <label for="teMinutos">Tiempo de infusión (min) *</label>
+            <input id="teMinutos" type="number" min="1" max="30" step="1" value="5">
+          </p>
+          <p class="campo">
+            <label for="tePropiedad">Propiedad para los filtros</label>
+            <select id="tePropiedad">
+              <option value="">Sin filtro especial</option>
+              <option value="calma">Calmante</option>
+              <option value="digestion">Digestiva</option>
+              <option value="energia">Energizante</option>
+              <option value="defensas">Defensas</option>
+            </select>
+          </p>
+          <p class="campo">
+            <label for="teEmoji">Icono <span>(opcional)</span></label>
+            <input id="teEmoji" type="text" maxlength="4" placeholder="🍵">
+          </p>
+        </div>
+
+        <p class="campo">
+          <label for="teBeneficios">Beneficios o descripción</label>
+          <textarea id="teBeneficios" rows="2" maxlength="250"
+                    placeholder="Ej. Calienta el cuerpo y acompaña la digestión."></textarea>
+        </p>
+
+        <p class="campo">
+          <label for="tePreparacion">Preparación</label>
+          <textarea id="tePreparacion" rows="2" maxlength="300"
+                    placeholder="Ej. 1 rama de canela en 250 ml de agua a 95 °C, 6 minutos tapada."></textarea>
+        </p>
+
+        <p class="campo">
+          <label>Foto del té <span>(opcional · se toma con la cámara del dispositivo)</span></label>
+        </p>
+        <div class="foto-te" id="fotoTeCaja">
+          <img id="fotoTeVista" class="foto-te__vista" alt="Vista previa de la foto del té" hidden>
+          <input type="hidden" id="teFoto">
+          <button id="btnTomarFoto" class="boton" type="button">📷 Tomar foto con la cámara</button>
+          <button id="btnQuitarFoto" class="boton boton--mini" type="button" hidden>✖ Quitar foto</button>
+        </div>
+
+        <div class="acciones">
+          <button id="btnGuardarTe" class="boton boton--relleno" type="submit">➕ Guardar té</button>
+          <button id="btnCancelarTe" class="boton" type="button" hidden>✖ Cancelar edición</button>
+          <button class="boton" type="reset">🧹 Limpiar</button>
+          <button id="btnAvisos" class="boton boton--preparada" type="button">🔔 Activar avisos</button>
+        </div>
+
+        <p id="msgTe" class="formulario-te__mensaje" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <!-- ===================== TEMPORIZADOR ===================== -->
+    <section class="seccion panel" id="temporizador">
+      <h2><span aria-hidden="true">⏱</span> Temporizador de infusión</h2>
+      <p class="seccion__bajada">
+        Cada hierba necesita un tiempo distinto en el agua. Con estos tres pasos tienes la
+        taza lista:
+      </p>
+
+      <ol class="temporizador__pasos">
+        <li><strong>Elige la hierba:</strong> pulsa “⏱ Temporizar” en su ficha.</li>
+        <li><strong>Échala al agua</strong> y pulsa <em>Empezar a infusionar</em>.</li>
+        <li><strong>Espera la campanada:</strong> el reloj avisa cuando puedas colar.</li>
+      </ol>
+
+      <div class="temporizador__tarjeta" id="temporizadorTarjeta">
+        <p class="temporizador__hierba" id="temporizadorHierba">🌼 Manzanilla · 5 min</p>
+
+        <p class="temporizador__reloj" id="temporizadorReloj">05:00</p>
+
+        <p class="temporizador__termina" id="temporizadorTermina">
+          Si empiezas ahora, estará lista a las 00:00
+        </p>
+
+        <div class="temporizador__barra" aria-hidden="true">
+          <span class="temporizador__relleno" id="temporizadorRelleno"></span>
+        </div>
+
+        <p class="temporizador__pastilla-caja">
+          <span class="temporizador__pastilla" id="temporizadorPastilla">En espera</span>
+        </p>
+
+        <p class="temporizador__estado" id="temporizadorEstado" role="status" aria-live="polite">
+          Échala al agua y pulsa “Empezar a infusionar”.
+        </p>
+      </div>
+
+      <div class="temporizador__acciones">
+        <button id="btnTemporizadorEmpezar" class="boton boton--relleno" type="button">▶ Empezar a infusionar</button>
+        <button id="btnTemporizadorDetener" class="boton" type="button">↺ Empezar de nuevo</button>
+      </div>
+    </section>
+
+    <!-- ===================== MEZCLA ===================== -->
+    <section class="seccion panel" id="mezcla">
+      <h2><span aria-hidden="true">🫖</span> Tu mezcla del día</h2>
+      <p class="seccion__bajada">
+        Añade hasta <strong>3 hierbas</strong> con el botón “Añadir a mezcla” de las fichas:
+        aquí aparece la receta combinada con su tiempo justo.
+      </p>
+
+      <ul class="mezcla__chips" id="mezclaChips"></ul>
+
+      <p class="mezcla__vacio" id="mezclaVacio">
+        Tu mezcla está vacía. Combina, por ejemplo, manzanilla con menta para una infusión
+        de calma y digestión.
+      </p>
+
+      <div class="mezcla__receta" id="mezclaReceta" hidden></div>
+
+      <div class="temporizador__acciones">
+        <button id="btnMezclaTemporizar" class="boton boton--relleno" type="button" hidden>⏱ Temporizar mezcla</button>
+        <button id="btnMezclaVaciar" class="boton" type="button" hidden>🧺 Vaciar mezcla</button>
+      </div>
+    </section>
+
+    <!-- ===================== RECETA DEL DÍA ===================== -->
+    <section class="seccion receta" id="receta">
+      <h2><span aria-hidden="true">🫖</span> Receta del día: té de manzanilla con jengibre</h2>
+      <ol class="receta__pasos">
+        <li>Hierve 500 ml de agua y déjala reposar un minuto (90 °C, sin hervir fuerte).</li>
+        <li>Añade 1 cucharada de manzanilla y 3 rodajas finas de jengibre.</li>
+        <li>Tapa la tetera y espera 5 minutos: la manzanilla se infusa y el jengibre se suelta.</li>
+        <li>Cuela, agrega miel al gusto y sirve tibia, ideal después de la cena.</li>
+      </ol>
+      <div class="acciones acciones--receta">
+        <button id="btnTemporizarReceta" class="boton boton--relleno" type="button">⏱ Temporizar receta (5 min)</button>
+        <button id="btnMezclarReceta" class="boton" type="button">🫖 Añadir receta a la mezcla</button>
+      </div>
+    </section>
+
+    <!-- ===================== DIARIO DE INFUSIONES ===================== -->
+    <section class="seccion favoritas" id="diario">
+      <h2><span aria-hidden="true">☕</span> Mi diario de infusiones</h2>
+      <p class="seccion__bajada">
+        Cada vez que preparas una hierba, pulsa <strong>“Preparé esta”</strong> en su ficha:
+        aquí queda tu historial, siempre con taza.
+      </p>
+
+      <p class="diario__resumen" id="diarioResumen">Todavía no has preparado ninguna infusión.</p>
+
+      <ul id="listaDiario" class="favoritas__lista"></ul>
+
+      <p id="vacioDiario" class="favoritas__vacio">
+        Tu diario está en blanco. La primera entrada aparecerá al pulsar
+        <strong>“Preparé esta”</strong> en cualquier ficha de las hierbas.
+      </p>
+
+      <div class="acciones">
+        <button id="btnReiniciarDiario" class="boton boton--mini" type="button">🧹 Reiniciar diario</button>
+      </div>
+    </section>
+
+    <!-- ===================== COMENTARIOS Y RECOMENDACIONES ===================== -->
+    <section class="seccion favoritas" id="comentarios">
+      <h2><span aria-hidden="true">💬</span> Comentarios y recomendaciones</h2>
+      <p class="seccion__bajada">
+        Déjanos tu comentario: <strong>recomienda un té</strong>, cuéntanos si te
+        <strong>pareció muy bueno</strong> y <strong>de qué te ayudó personalmente</strong>.
+        Cada comentario queda <strong>guardado en tu navegador</strong> —funciona sin conexión—,
+        con un <strong>aviso</strong> al guardar, y puedes <strong>actualizar</strong>, 
+        <strong>modificar</strong> o <strong>eliminar</strong> los tuyos cuando quieras.
+      </p>
+
+      <form id="formComentario" class="formulario-te formulario-comentario" novalidate>
+        <input type="hidden" id="comentarioId">
+
+        <div class="formulario-te__fila">
+          <p class="campo">
+            <label for="comNombre">Tu nombre *</label>
+            <input id="comNombre" type="text" maxlength="40" required
+                   placeholder="Ej. Ana" autocomplete="off">
+          </p>
+          <p class="campo">
+            <label for="comTe">Té recomendado <span>(opcional)</span></label>
+            <input id="comTe" type="text" maxlength="50"
+                   placeholder="Ej. Té de manzanilla" list="sugerenciasCom" autocomplete="off">
+            <datalist id="sugerenciasCom">
+              <option value="Té de manzanilla"></option>
+              <option value="Té de jengibre"></option>
+              <option value="Té de menta"></option>
+              <option value="Té de lavanda"></option>
+              <option value="Té de canela"></option>
+              <option value="Té verde"></option>
+              <option value="Té de romero"></option>
+              <option value="Té de caléndula"></option>
+            </datalist>
+          </p>
+        </div>
+
+        <p class="campo">
+          <label for="comTexto">Tu comentario *</label>
+          <textarea id="comTexto" rows="3" maxlength="400" required
+                    placeholder="Ej. El té de manzanilla está muy bueno: me ayuda personalmente a relajarme y dormir mejor por la noche."></textarea>
+        </p>
+
+        <div class="acciones">
+          <button id="btnGuardarComentario" class="boton boton--relleno" type="submit">➕ Publicar comentario</button>
+          <button id="btnCancelarComentario" class="boton" type="button" hidden>✖ Cancelar edición</button>
+          <button class="boton" type="reset">🧹 Limpiar</button>
+        </div>
+
+        <p id="msgComentario" class="formulario-te__mensaje" role="status" aria-live="polite"></p>
+      </form>
+
+      <ul id="listaComentarios" class="comentarios__lista"></ul>
+
+      <p id="vacioComentarios" class="favoritas__vacio">
+        Todavía no hay comentarios. Sé la primera persona en recomendar un té 🌿
+      </p>
+
+      <div class="acciones">
+        <button id="btnLimpiarComentarios" class="boton boton--mini" type="button">🗑️ Borrar todos los comentarios</button>
+      </div>
+    </section>
+
+    <!-- ===================== ELEMENTOS FÍSICOS DEL DISPOSITIVO ===================== -->
+    <section class="seccion panel" id="dispositivo">
+      <h2><span aria-hidden="true">📱</span> Elementos físicos del dispositivo</h2>
+      <p class="seccion__bajada">
+        La app usa el <strong>hardware</strong> de tu teléfono o computadora:
+        <strong>vibración</strong> para avisarte que la infusión está lista,
+        <strong>geolocalización</strong> para saber dónde estás,
+        <strong>acelerómetro y brújula</strong> para controlar el temporizador inclinando el
+        dispositivo, <strong>batería</strong> para conocer el nivel de carga y
+        <strong>cámara</strong> para fotografiar el té que prepares.
+      </p>
+
+      <div class="sensores" id="sensores">
+
+        <article class="sensor">
+          <span class="sensor__ico" aria-hidden="true">📳</span>
+          <h3>Vibración</h3>
+          <p class="sensor__dato" id="datoVibracion">Sin probar todavía.</p>
+          <label class="sensor__opcion">
+            <input type="checkbox" id="chkVibrarTemporizador" checked>
+            Vibrar cuando la infusión esté lista
+          </label>
+          <div class="sensor__acciones">
+            <button id="btnVibrar" class="boton boton--mini" type="button">📳 Probar vibración</button>
+          </div>
+        </article>
+
+        <article class="sensor">
+          <span class="sensor__ico" aria-hidden="true">📍</span>
+          <h3>Geolocalización</h3>
+          <p class="sensor__dato" id="datoUbicacion">Aún no has compartido tu ubicación.</p>
+          <div class="sensor__acciones">
+            <button id="btnUbicacion" class="boton boton--mini" type="button">📍 Usar mi ubicación</button>
+          </div>
+        </article>
+
+        <article class="sensor">
+          <span class="sensor__ico" aria-hidden="true">🧭</span>
+          <h3>Brújula e inclinación</h3>
+          <p class="sensor__dato" id="datoOrientacion">Aún no hay lectura del sensor.</p>
+          <label class="sensor__opcion">
+            <input type="checkbox" id="chkInclinacion">
+            Inclinar el dispositivo para arrancar o pausar el temporizador
+          </label>
+          <div class="sensor__acciones">
+            <button id="btnOrientacion" class="boton boton--mini" type="button">🧭 Activar brújula</button>
+          </div>
+        </article>
+
+        <article class="sensor">
+          <span class="sensor__ico" aria-hidden="true">🔋</span>
+          <h3>Batería</h3>
+          <p class="sensor__dato" id="datoBateria">Aún no se ha leído la batería.</p>
+          <div class="sensor__acciones">
+            <button id="btnBateria" class="boton boton--mini" type="button">🔋 Ver nivel de batería</button>
+          </div>
+        </article>
+
+        <article class="sensor">
+          <span class="sensor__ico" aria-hidden="true">📷</span>
+          <h3>Cámara</h3>
+          <p class="sensor__dato" id="datoCamara">Toma la foto de un té y guárdala en tu ficha.</p>
+          <div class="sensor__acciones">
+            <button id="btnCamaraSensor" class="boton boton--mini" type="button">📷 Abrir la cámara</button>
+          </div>
+        </article>
+
+        <article class="sensor">
+          <span class="sensor__ico" aria-hidden="true">🌐</span>
+          <h3>Conexión</h3>
+          <p class="sensor__dato" id="datoConexion">Leyendo el estado de la red…</p>
+          <div class="sensor__acciones">
+            <button id="btnEstadoRed" class="boton boton--mini" type="button">🌐 Revisar mi conexión</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p class="pie__ornamento" aria-hidden="true">🌱 · 🍃 · 🌿</p>
+    <p>
+      Herbalife · Bienestar en cada taza · Práctica 1 ·
+      Infusiones preparadas: <strong id="contadorPie">0</strong><br>
+      <a class="pie__admin" href="admin/galeria.php">Administrar galería EMARI</a>
+    </p>
+  </footer>
+
+  <!-- ===================== VISOR DE LA GALERÍA ===================== -->
+  <div class="lightbox" id="lightbox" hidden>
+    <figure class="lightbox__caja" role="dialog" aria-modal="true"
+            aria-labelledby="lightboxTitulo" aria-describedby="lightboxTexto">
+      <button class="lightbox__cerrar" type="button" data-cerrar-lightbox
+              aria-label="Cerrar imagen">×</button>
+      <button class="lightbox__nav lightbox__nav--anterior" type="button" data-anterior
+              aria-label="Imagen anterior">‹</button>
+      <img class="lightbox__imagen" id="lightboxImagen" src="galeria/emari-1.svg" alt="">
+      <figcaption class="lightbox__pie">
+        <h3 id="lightboxTitulo">Tés e infusiones</h3>
+        <p id="lightboxTexto">Preparaciones artesanales con hierbas seleccionadas.</p>
+        <span class="lightbox__cuenta" id="lightboxCuenta">1 de 4</span>
+      </figcaption>
+      <button class="lightbox__nav lightbox__nav--siguiente" type="button" data-siguiente
+              aria-label="Imagen siguiente">›</button>
+    </figure>
+  </div>
+
+  <!-- ===================== CÁMARA (elemento físico) ===================== -->
+  <div class="lightbox" id="camara" hidden>
+    <figure class="lightbox__caja lightbox__caja--camara" role="dialog" aria-modal="true"
+            aria-labelledby="camaraTitulo">
+      <button class="lightbox__cerrar" type="button" data-cerrar-camara aria-label="Cerrar cámara">×</button>
+      <h3 id="camaraTitulo" class="camara__titulo">📷 Toma la foto de tu té</h3>
+      <video id="camaraVideo" class="camara__video" autoplay playsinline muted></video>
+      <canvas id="camaraLienzo" hidden></canvas>
+      <p class="camara__nota" id="camaraNota">Apunta a tu taza o a la hierba y dispara.</p>
+      <div class="camara__acciones">
+        <button id="btnDisparar" class="boton boton--relleno" type="button">📸 Disparar</button>
+        <button id="btnCancelarCamara" class="boton" type="button">✖ Cancelar</button>
+      </div>
+    </figure>
+  </div>
+
+  <div id="contenedorAvisos" class="avisos-flotantes" role="status" aria-live="polite"></div>
+
+  <script src="splash.js"></script>
+  <script src="galeria.js"></script>
+  <script src="sync.js"></script>
+  <script src="servidor.js"></script>
+  <script src="cliente.js"></script>
+  <script src="dispositivos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

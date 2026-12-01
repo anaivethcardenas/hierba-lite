@@ -1,0 +1,25 @@
+# Credenciales y configuración local (nunca versionar)
+admin/clave.php
+# Panel histórico de galería: ya no se usa; conservado solo en local.
+admin/config.php
+config/config.php
+.env
+
+# Proyecto ajeno: permanece en local, pero no forma parte de esta PWA
+sistema_ventas/
+
+# Archivos del sistema / editores
+Thumbs.db
+desktop.ini
+.DS_Store
+*.swp
+.vscode/
+.idea/
+
+# Dependencias node (pruebas locales)
+node_modules/
+package-lock.json
+
+# Cache de Python (py_compile)
+__pycache__/
+*.pyc

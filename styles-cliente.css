@@ -1,0 +1,116 @@
+/* ==========================================================================
+   HIERBALITE - Estilos de la sección «Mi cuenta» (Etapa 5)
+   Complementa styles.css; no modifica Splash, Home ni galería.
+   ========================================================================== */
+
+.cliente-rejilla {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+  margin-top: 18px;
+  align-items: start;
+}
+
+.cliente-tarjeta {
+  background: rgba(253, 253, 247, .9);
+  border: 1px solid rgba(63, 107, 79, .18);
+  border-radius: 22px;
+  padding: 18px;
+  box-shadow: 0 12px 30px rgba(74, 90, 76, .08);
+}
+
+.cliente-tarjeta[hidden] { display: none !important; }
+
+.cliente-tarjeta h3 {
+  margin: 0 0 12px;
+  font-family: var(--fuente-titulo, "Century Gothic", "Segoe UI", sans-serif);
+  color: var(--hoja, #3f6b4f);
+  font-size: 1.05rem;
+}
+
+.cliente-forma { display: grid; gap: 10px; }
+
+.cliente-forma label,
+.cliente-forma select,
+.cliente-forma input,
+.cliente-forma textarea {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.cliente-forma label {
+  font-size: .78rem;
+  font-weight: 700;
+  color: var(--hoja, #3f6b4f);
+}
+
+.cliente-forma input,
+.cliente-forma select,
+.cliente-forma textarea {
+  margin-top: 4px;
+  padding: 9px 11px;
+  border: 2px solid var(--hoja-claro, #9caf88);
+  border-radius: 12px;
+  background: #fff;
+  color: var(--texto, #4a5a4c);
+  font: inherit;
+  font-size: .9rem;
+}
+
+.cliente-forma input:focus,
+.cliente-forma select:focus,
+.cliente-forma textarea:focus {
+  outline: none;
+  border-color: var(--hoja, #3f6b4f);
+  box-shadow: 0 0 0 4px rgba(63, 107, 79, .12);
+}
+
+.cliente-tarjeta hr {
+  border: 0;
+  border-top: 1px solid rgba(63, 107, 79, .16);
+  margin: 16px 0;
+}
+
+.cliente-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 300px;
+  overflow-y: auto;
+}
+
+.cliente-lista li {
+  padding: 9px 0;
+  border-bottom: 1px dashed rgba(63, 107, 79, .18);
+  font-size: .86rem;
+}
+
+.cliente-lista li:last-child { border-bottom: 0; }
+
+.cliente-mensaje {
+  margin: 10px 0 0;
+  font-size: .8rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.cliente-mensaje--ok { color: #2f6b45; }
+.cliente-mensaje--error { color: #a1462d; }
+.cliente-mensaje--info { color: #8a6a25; }
+
+.cliente-etiqueta {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #eef4e3;
+  color: #3f6b4f;
+  font-size: .72rem;
+  font-weight: 700;
+}
+
+@media (max-width: 560px) {
+  .cliente-tarjeta { padding: 14px; }
+  .cliente-rejilla { gap: 12px; }
+}

@@ -1,0 +1,31 @@
+{
+    "version": 1,
+    "actualizado": "2026-11-29T03:07:33+01:00",
+    "fuente": "cache-de-mysql",
+    "imagenes": [
+        {
+            "slot": 1,
+            "archivo": "galeria/emari-1.svg",
+            "titulo": "Tés e infusiones",
+            "texto": "Preparaciones artesanales con hierbas seleccionadas para acompañar tus mañanas y tus noches."
+        },
+        {
+            "slot": 2,
+            "archivo": "galeria/emari-2.svg",
+            "titulo": "Hierbas naturales",
+            "texto": "Romero, lavanda, manzanilla y más, conservadas con cuidado para que disfrutes todo su aroma."
+        },
+        {
+            "slot": 3,
+            "archivo": "galeria/emari-3.svg",
+            "titulo": "Nuestro espacio",
+            "texto": "Un rincón cálido pensado para descubrir nuevos sabores y llevarte lo mejor de EMARI."
+        },
+        {
+            "slot": 4,
+            "archivo": "galeria/emari-4.svg",
+            "titulo": "Pedidos y entregas",
+            "texto": "Preparamos tu pedido con dedicación para que recibas tus productos favoritos donde los necesites."
+        }
+    ]
+}

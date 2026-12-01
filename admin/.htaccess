@@ -1,0 +1,5 @@
+Options -Indexes
+
+<FilesMatch "^(config|clave)\.php$">
+    Require all denied
+</FilesMatch>
